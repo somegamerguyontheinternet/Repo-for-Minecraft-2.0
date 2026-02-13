@@ -1,0 +1,3 @@
+To start, open up the file, and make sure you have Java installed. This server has it's own GUI!
+
+To input server commands type the command with no slash. To get commands (operator) and type it in game, type "op (Username)".

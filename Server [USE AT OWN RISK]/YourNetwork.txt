@@ -1,0 +1,8 @@
+Type "ipconfig" in your CMD to get your local networking info and get you IPV4 address for your local IP.
+Go to [https://thebreakdown.xyz/whats-my-ip-address/] to find your public forwarded IP.
+To join your public or local ip, type:
+
+"###.###.###:####" <- (your port (after colon))
+(your ip (before colon))
+
+Only do this for you local ip if the ip "localhost" is not working.

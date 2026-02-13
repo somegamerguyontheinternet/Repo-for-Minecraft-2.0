@@ -1,0 +1,1 @@
+If start up fails, make sure in "eula.txt" eula is set to "true".
